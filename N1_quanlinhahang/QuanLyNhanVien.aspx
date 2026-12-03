@@ -1,4 +1,4 @@
-﻿<%@ Page Title="Quản Lý Nhân Viên" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="QuanLyNhanVien.aspx.cs" Inherits="N1_quanlinhahang.QuanLyNhanVien" %>
+<%@ Page Title="Quản Lý Nhân Viên" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="QuanLyNhanVien.aspx.cs" Inherits="N1_quanlinhahang.QuanLyNhanVien" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
     <h3 class="mb-4 font-weight-bold text-white"><i class="fas fa-users text-warning mr-2"></i> Quản Lý Nhân Sự & Nhân Viên</h3>
 
