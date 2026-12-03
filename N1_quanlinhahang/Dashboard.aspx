@@ -1,4 +1,4 @@
-﻿<%@ Page Title="Bảng Điều Khiển" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Dashboard.aspx.cs" Inherits="N1_quanlinhahang.Dashboard" %>
+<%@ Page Title="Bảng Điều Khiển" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Dashboard.aspx.cs" Inherits="N1_quanlinhahang.Dashboard" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
 
     <!-- CSS tùy chỉnh hiệu ứng chuyển động khi di chuột và Dropdown -->
