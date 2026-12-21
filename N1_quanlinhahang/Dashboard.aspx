@@ -30,14 +30,11 @@
             display: block !important;
         }
     </style>
-    
-    <!-- Thanh thông tin đầu trang kết hợp Dropdown Menu Tài Khoản -->
     <div class="d-flex justify-content-between align-items-center mb-4">
         <div class="p-2 px-3 rounded bg-dark border border-secondary text-warning font-weight-bold shadow-sm">
             <i class="fas fa-database mr-2"></i> CSDL: QL_NhaHang_Moi
         </div>
         
-        <!-- Dropdown Menu Tài Khoản (Quản Lý Chính) -->
         <div class="dropdown" style="position: relative;">
             <button class="btn btn-dark border border-secondary dropdown-toggle text-warning font-weight-bold px-3 py-2" type="button" id="userMenuButton" style="background-color: #1e222d;">
                 <i class="fas fa-user-circle mr-2 text-warning"></i> Quản Lý Chính
