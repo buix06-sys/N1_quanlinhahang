@@ -1,4 +1,4 @@
-﻿<%@ Page Title="Quản Lý Đặt Bàn" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="QuanLyDatBan.aspx.cs" Inherits="N1_quanlinhahang.QuanLyDatBan" %>
+<%@ Page Title="Quản Lý Đặt Bàn" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="QuanLyDatBan.aspx.cs" Inherits="N1_quanlinhahang.QuanLyDatBan" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
     <h3 class="mb-4 font-weight-bold text-white"><i class="fas fa-calendar-alt text-warning mr-2"></i> Quản Lý Lịch Đặt Bàn</h3>
 
