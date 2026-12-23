@@ -6,8 +6,8 @@ namespace N1_quanlinhahang
 {
     public class KetNoiCSDL
     {
-        // Chuỗi kết nối trực tiếp chuẩn xác với Server của bạn
-        private string strCon = @"Data Source=ADMIN-PC\SQLEXPRESS;Initial Catalog=QL_NhaHang_Moi;Integrated Security=True";
+
+        private string strCon = @"Data Source=.\SQLEXPRESS;Initial Catalog=QL_NhaHang_Moi;Integrated Security=True;TrustServerCertificate=True";
 
         public SqlConnection LayKetNoi()
         {
