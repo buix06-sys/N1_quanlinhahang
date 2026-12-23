@@ -1,6 +1,5 @@
 <%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Login.aspx.cs" Inherits="N1_quanlinhahang.Login" %>
 
-
 <!DOCTYPE html>
 <html lang="vi">
 <head runat="server">
